@@ -2,17 +2,14 @@ html{
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-header h1{
-    color: rgb(249, 188, 198);
-}
-
 header{
-    background: rgb(129, 17, 36);
+    background-color: rgb(129, 17, 36);
     padding: 1% 5%;
     margin: 0;
     position: sticky;
     overflow: hidden;
     top: 0;
+    color: rgb(249, 188, 198);
 }
 
 .first{
@@ -21,7 +18,7 @@ header{
 }
 
 .second{
-    background: rgb(255, 225, 230);
+    background-color: rgb(255, 225, 230);
     padding: 1% 5%;
 }
 
@@ -31,9 +28,9 @@ form{
     padding: 1% 2%;
 }
 
-form button{
+button{
     border: none;
-    background:rgb(129, 17, 36);
+    background-color:rgb(129, 17, 36);
     color:rgb(255, 255, 230);
     cursor: pointer;
 }
